@@ -1,0 +1,15 @@
+**What can JavaScript do?**
+1. JavaScript can change HTML content
+2. JavaScript can change HTML attributes
+3. JavaScript can change CSS style
+4. JavaScript can hide HTML elements
+5. JavaScript can show hidden HTML elements
+
+**Where to Insert JavaScript**
+1. * JavaScript in <head>
+2. * JavaScript in <body>
+3. * JavaScript in an external file
+4. * JavaScript in an external url
+5. * JavaScript in an external folder
+6. * Where to Explained
+
