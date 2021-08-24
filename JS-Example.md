@@ -13,3 +13,9 @@
 5. * JavaScript in an external folder
 6. * Where to Explained
 
+** String Concatenation**
+<script>
+let text1 = "What a very ";
+text1 += "nice day";
+document.getElementById("demo").innerHTML = text1;
+</script>
