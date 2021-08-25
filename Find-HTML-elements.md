@@ -8,7 +8,6 @@ To do so, you have to find the elements first. There are several ways to do this
 
 **The following HTML objects (and object collections) are also accessible:**
 
-
 1. document.anchors
 1. document.body
 1. document.documentElement
@@ -28,3 +27,11 @@ To do so, you have to find the elements first. There are several ways to do this
 1. pattern	Specifies the value pattern of an input element
 1. required	Specifies that the input field requires an element
 1. type 	         Specifies the type of an input element
+
+**Constraint Validation CSS Pseudo Selectors**
+Selector	Description
+1. :disabled	Selects input elements with the "disabled" attribute specified
+1. :invalid	Selects input elements with invalid values
+1. :optional	Selects input elements with no "required" attribute specified
+1. :required	Selects input elements with the "required" attribute specified
+1. :valid	Selects input elements with valid values
