@@ -3,5 +3,28 @@ To do so, you have to find the elements first. There are several ways to do this
 * Finding HTML elements by id
 * Finding HTML elements by tag name
 * Finding HTML elements by class name
-* Finding HTML elements by CSS selectors
+* Finding HTML elements by CSS select****ors
 * Finding HTML elements by HTML object collections
+
+**The following HTML objects (and object collections) are also accessible:**
+
+
+1. document.anchors
+1. document.body
+1. document.documentElement
+1. document.embeds
+1. document.forms
+1. document.head
+1. document.images
+1. document.links
+1. document.scripts
+1. document.title
+
+**Constraint Validation HTML Input Attributes**
+1. Attribute	Description
+1. disabled	Specifies that the input element should be disabled
+1. max	Specifies the maximum value of an input element
+1. min	Specifies the minimum value of an input element
+1. pattern	Specifies the value pattern of an input element
+1. required	Specifies that the input field requires an element
+1. type 	         Specifies the type of an input element
