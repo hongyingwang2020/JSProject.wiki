@@ -13,6 +13,6 @@ Brackets are used to find a range of characters:
 1. (x|y)	Find any of the alternatives separated with |
 
 **Quantifier	Description	**
-1. n+	Matches any string that contains at least one n
-1. n*	Matches any string that contains zero or more occurrences of n
-1. n?	Matches any string that contains zero or one occurrences of n
+1. n+	Matches any string that contains **at least one** n
+1. n*	Matches any string that contains **zero or more **occurrences of n
+1. n?	Matches any string that contains **zero or one **occurrences of n
