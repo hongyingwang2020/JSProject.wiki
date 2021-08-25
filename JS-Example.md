@@ -30,3 +30,7 @@ answer1 + "<br>" +
 answer2 + "<br>" + 
 answer3;
 </script>
+
+**Str**
+1. str.indexOf
+2.
