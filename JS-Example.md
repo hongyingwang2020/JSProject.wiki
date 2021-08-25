@@ -86,13 +86,21 @@ const d = new Date(2018, 11, 24, 10, 33, 30, 0);
 
 **Essensial Map() Methods**
 
+1. Method	Description
+1. new Map()	Creates a new Map object
+1. set()	Sets a value for a key in a Map object
+1. get()	Gets a value for a key in a Map object
+1. entries()	Returns an array of the key/value pairs in a Map object
+1. keys()	Returns an array of the keys in a Map object
+1. values()	Returns an array of the values in a Map object
+1. Map() Properties
+1. Property	Description
+1. size	Gets a value for a key in a Map object
+
+**Other Map() Methods --Set()**
+
 Method	Description
-new Map()	Creates a new Map object
-set()	Sets a value for a key in a Map object
-get()	Gets a value for a key in a Map object
-entries()	Returns an array of the key/value pairs in a Map object
-keys()	Returns an array of the keys in a Map object
-values()	Returns an array of the values in a Map object
-Map() Properties
-Property	Description
-size	Gets a value for a key in a Map object
+1. clear()	        Removes all elements in a Map
+1. delete()	Removes an element specified by a key.
+1. has()	         Returns true if a key exists.
+1. forEach()	Invokes a callback for each key/value pair.
