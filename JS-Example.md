@@ -35,3 +35,17 @@ answer3;
 1. str.indexOf
 2. text.search(/\bLO/i)
 3. text.match(/(red|green)/g)
+
+**Num **
+1. * var num = 5.56789;  
+1. *    
+1. * var a = num.toFixed(); // 6  
+1. * var b = num.toFixed(2); // 5.57  
+1. * var c = num.toFixed(10); // 5.5678900000  
+1. *   
+1. * var a1 = num.toPrecision(); // 5.56789  
+1. * var b1 = num.toPrecision(2); // 5.6  
+1. * var c1 = num.toPrecision(10); // 5.567890000  
+1. * x.valueOf()
+**The Number() Method**
+**Number() can be used to convert JavaScript variables to numbers:**
