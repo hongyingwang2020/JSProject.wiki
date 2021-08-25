@@ -62,6 +62,9 @@ const cars = ["Saab", "Volvo", "BMW"];
 const person = {firstName:"John", lastName:"Doe", age:46};
 document.getElementById("demo").innerHTML = cars;
 **Looping Array Elements**
+for (let x in person) {
+  txt += person[x];
+}
 **delete Array Elements**
 const fruits = ["Banana", "Orange", "Apple", "Mango"];
 delete fruits[0]; 
@@ -80,3 +83,16 @@ new Date(year, month, ...) creates a new date object with a specified date and t
 7 numbers specify year, month, day, hour, minute, second, and millisecond (in that order):
 Example
 const d = new Date(2018, 11, 24, 10, 33, 30, 0);
+
+**Essensial Map() Methods**
+
+Method	Description
+new Map()	Creates a new Map object
+set()	Sets a value for a key in a Map object
+get()	Gets a value for a key in a Map object
+entries()	Returns an array of the key/value pairs in a Map object
+keys()	Returns an array of the keys in a Map object
+values()	Returns an array of the values in a Map object
+Map() Properties
+Property	Description
+size	Gets a value for a key in a Map object
