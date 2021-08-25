@@ -45,3 +45,19 @@ Selector	Description
 5. When an input field is changed
 6. When an HTML form is submitted
 7.When a user strokes a key
+
+** Other Window Methods** 
+Some other methods:
+
+1.window.open() - open a new window
+2.window.close() - close the current window
+3.window.moveTo() - move the current window
+4.window.resizeTo() - resize the current window
+5.window.innerWidth;
+6.window.innerHeight;
+7.screen.width
+8.screen.height
+9.screen.availWidth
+10.screen.availHeight
+11.screen.colorDepth
+12.screen.pixelDepth
