@@ -33,4 +33,5 @@ answer3;
 
 **Str**
 1. str.indexOf
-2.
+2. text.search(/\bLO/i)
+3. text.match(/(red|green)/g)
