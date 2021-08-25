@@ -14,16 +14,18 @@
 6. * Where to Explained
 
 ** String Concatenation**
-<script>
-let text1 = "What a very ";
-text1 += "nice day";
-document.getElementById("demo").innerHTML = text1;
-</script>
+1. <script>
+1. let text1 = "What a very ";
+1. text1 += "nice day";
+1. document.getElementById("demo").innerHTML = text1;
+1. </script>
+
+***
 
 <script>
-let answer1 = "It's alright";
-let answer2 = "He is called 'Johnny'";
-let answer3 = 'He is called "Johnny"';
+1. let answer1 = "It's alright";
+1. let answer2 = "He is called 'Johnny'";
+1. let answer3 = 'He is called "Johnny"';
 
 document.getElementById("demo").innerHTML =
 answer1 + "<br>" + 
@@ -66,10 +68,10 @@ for (let x in person) {
   txt += person[x];
 }
 **delete Array Elements**
-const fruits = ["Banana", "Orange", "Apple", "Mango"];
-delete fruits[0]; 
-const fruits = ["Banana", "Orange", "Lemon", "Apple", "Mango"];
-const citrus = fruits.slice(1);
+1. const fruits = ["Banana", "Orange", "Apple", "Mango"];
+1. delete fruits[0]; 
+1. const fruits = ["Banana", "Orange", "Lemon", "Apple", "Mango"];
+1. const citrus = fruits.slice(1);
 
 **concatenate Array Elements**
 const arr1 = ["Cecilie", "Lone"];
