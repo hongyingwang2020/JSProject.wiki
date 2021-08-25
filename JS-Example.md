@@ -106,3 +106,9 @@ Method	Description
 1. delete()	Removes an element specified by a key.
 1. has()	         Returns true if a key exists.
 1. forEach()	Invokes a callback for each key/value pair.
+
+// Create a new Set
+const letters = new Set(["a","b","c"]);
+
+// Display set.size
+document.getElementById("demo").innerHTML = letters.size;
