@@ -49,3 +49,34 @@ answer3;
 1. * x.valueOf()
 **The Number() Method**
 **Number() can be used to convert JavaScript variables to numbers:**
+**The parseInt() Method**
+parseInt() parses a string and returns a whole number. Spaces are allowed. Only the first number is returned:
+**The parseFloat() Method**
+parseFloat() parses a string and returns a number. Spaces are allowed. Only the first number is returned:
+**Array**
+const cars = [];
+cars[0]= "Saab";
+cars[1]= "Volvo";
+cars[2]= "BMW";
+const cars = ["Saab", "Volvo", "BMW"];
+const person = {firstName:"John", lastName:"Doe", age:46};
+document.getElementById("demo").innerHTML = cars;
+**Looping Array Elements**
+**delete Array Elements**
+const fruits = ["Banana", "Orange", "Apple", "Mango"];
+delete fruits[0]; 
+const fruits = ["Banana", "Orange", "Lemon", "Apple", "Mango"];
+const citrus = fruits.slice(1);
+
+**concatenate Array Elements**
+const arr1 = ["Cecilie", "Lone"];
+const arr2 = ["Emil", "Tobias", "Linus"];
+const arr3 = ["Robin", "Morgan"];
+const myChildren = arr1.concat(arr2, arr3);
+
+**concatenate Date Elements**
+
+new Date(year, month, ...) creates a new date object with a specified date and time.
+7 numbers specify year, month, day, hour, minute, second, and millisecond (in that order):
+Example
+const d = new Date(2018, 11, 24, 10, 33, 30, 0);
