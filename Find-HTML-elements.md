@@ -35,3 +35,13 @@ Selector	Description
 1. :optional	Selects input elements with no "required" attribute specified
 1. :required	Selects input elements with the "required" attribute specified
 1. :valid	Selects input elements with valid values
+
+** Examples of HTML events:**
+
+1. When a user clicks the mouse
+2. When a web page has loaded
+3. When an image has been loaded
+4. When the mouse moves over an element
+5. When an input field is changed
+6. When an HTML form is submitted
+7.When a user strokes a key
